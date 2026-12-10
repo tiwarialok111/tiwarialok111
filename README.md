@@ -1,118 +1,69 @@
-# Hi, I'm Alok Kumar Tiwari 👋
 
-### MERN Stack Developer | Full Stack Web Developer
+# Alok Kumar Tiwari
 
-🚀 Passionate about building scalable full-stack web applications and AI-powered platforms  
-🎓 3rd Year B.Tech CSE Student at Parul University  
-💡 Interested in MERN Stack, Backend Engineering, Real-Time Applications, and AI Integrations  
-🎯 Currently seeking internship opportunities in Software Development and Full Stack Engineering  
+**Aspiring Software Engineer | Full Stack Developer | MERN Stack**
 
----
+Final-year Computer Science and Engineering student at Parul University with an interest in full-stack development, backend engineering, and scalable software systems.
 
-# 🚀 About Me
+Focused on building practical applications, writing maintainable code, and strengthening problem-solving skills using Java.
 
-- 💻 Building full-stack web applications using the MERN stack
-- ⚡ Exploring scalable backend architectures and modern web technologies
-- 🧠 Integrating AI capabilities using Gemini API
-- 📚 Strong foundation in OOP, DBMS, Operating Systems, and Computer Networks
-- 🔍 Improving DSA and backend engineering skills consistently
+## Technical Skills
 
----
+### Programming Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
 
-# 🛠 Tech Stack
+### Frontend Development
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
 
-## Languages & Technologies
+### Backend Development
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
-![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=for-the-badge&logo=puppeteer&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+### Databases
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
----
+### Developer Tools & Integrations
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 
-# 📌 Featured Projects
+## Computer Science Fundamentals
 
-## 🏙 Smart City Portal
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
 
-A MERN stack platform designed to help citizens report and track civic issues efficiently.
+## Featured Projects
 
-### Key Features
-- User authentication system
-- Civic issue reporting
-- Real-time updates using Socket.IO
-- Admin dashboard
-- Responsive modern UI
-- MongoDB database integration
+### Smart City Portal
+A full-stack civic issue management platform featuring authentication, complaint tracking, real-time updates, and administrative dashboards.
 
-### Tech Used
-React.js • Node.js • Express.js • MongoDB • Socket.IO
+**Stack:** React, Node.js, Express.js, MongoDB, Socket.IO
 
----
+### AI Resume Analyzer
+An AI-powered platform providing resume evaluation, ATS-style scoring, and personalized improvement suggestions.
 
-## 📄 AI Resume Analyzer
+**Stack:** React, Node.js, Express.js, MongoDB, Gemini API
 
-An AI-powered resume analysis platform that evaluates resumes and provides intelligent feedback.
+## Current Focus
 
-### Key Features
-- Resume upload system
-- AI-based resume analysis
-- ATS-style feedback
-- Resume scoring system
-- Smart suggestions using Gemini API
+- Data Structures and Algorithms using Java
+- Backend Engineering and System Design
+- Scalable Full Stack Applications
 
-### Tech Used
-React.js • Node.js • Express.js • MongoDB • Gemini API
+## Connect With Me
 
----
-
-# 🌱 Currently Learning
-
-- Advanced MERN Stack Development
-- Backend Architecture
-- System Design Fundamentals
-- DSA for Product-Based Companies
-- Scalable Web Application Development
-
----
-
-# 🎯 Career Objective
-
-Aspiring Software Engineer with strong interest in full-stack development and scalable backend systems.  
-Currently seeking internship opportunities to apply and expand practical engineering skills.
-
----
-
-# 📈 GitHub Goals
-
-- Build production-level full-stack projects
-- Contribute consistently to GitHub
-- Learn scalable system architecture
-- Improve problem-solving and backend engineering
-
----
-
-# 📫 Connect With Me
-
-### LinkedIn
-https://www.linkedin.com/in/alok-tiwari-892283300/
-
-### GitHub
-https://github.com/tiwarialok111
-
----
-
-# ⚡ Fun Fact
-
-I enjoy transforming real-world problems into scalable web applications using modern technologies.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alok-tiwari-892283300/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tiwarialok111)
